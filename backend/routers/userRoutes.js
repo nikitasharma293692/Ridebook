@@ -1,6 +1,6 @@
 import { Router } from "express";
 import getAllUsers, * as User from "../controllers/dashboard/user/get.js";
-import authentication from "../Middleware/auth.js";
+import authentication from "../middleware/auth.js"
 import { createLoginUser, userLogin } from "../controllers/dashboard/user/userLogin.js";
 
 const userRoutes = Router();
